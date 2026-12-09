@@ -1,4 +1,5 @@
-## PanelCompare
+<img src="banner.png" alt="PanelCompare: open data on SMM panels" width="100%">
+
 
 Open data on **SMM panels**, the wholesale resellers behind social-media engagement services. Every day
 [panelcompare.com](https://panelcompare.com) reads the public price lists of 100+ panels, maps each listing onto one
